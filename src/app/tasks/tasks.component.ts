@@ -1,15 +1,9 @@
 import { Component, Input } from '@angular/core';
-import { DUMMY_USERS } from '../dummy-users';
-import { TaskComponent } from "./task/task.component";
-import { NgFor } from '@angular/common';
-import { NewTaskComponent } from "./new-task/new-task.component";
-import { type Task } from './task/task.model';
-import { type NewTaskData } from './task/task.model';
 import { TasksService } from './tasks.services';
 
 @Component({
   selector: 'app-tasks',
-  imports: [TaskComponent, NgFor, NewTaskComponent],
+  standalone:false,
   templateUrl: './tasks.component.html',
   styleUrl: './tasks.component.css'
 })
